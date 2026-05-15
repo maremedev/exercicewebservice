@@ -1,0 +1,32 @@
+
+  isepat:
+    administrateur:
+      directeur:
+        prenom: Moustapha
+        nom: Fall
+      contact:
+        email: mfall@isepat.edu.sn
+        tel: 775674983
+        adresse: yoff
+
+  spring:
+    application:
+      name: GestionScolaire
+
+    datasource:
+      url: jdbc:mysql://localhost:3306/scolaire_gestion
+      username: root
+      password: passer
+      driver-class-name: com.mysql.cj.jdbc.Driver
+
+    jpa:
+      hibernate:
+        ddl-auto: create
+        profiles:
+          active: dev, prod
+  logging:
+    level:
+      root: info
+      org.hibernate.SQL: warn
+      org.springframework.web: warn
+      sn.edu: trace

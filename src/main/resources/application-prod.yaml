@@ -1,0 +1,8 @@
+
+  spring:
+    application:
+      name: GestionScolaire
+      datasource:
+        url: jdbc:postgresql://postgresql:5432/scolaire_gestion_prod
+
+

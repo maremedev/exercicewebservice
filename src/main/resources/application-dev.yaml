@@ -1,0 +1,19 @@
+spring:
+  application:
+    name: GestionScolaire
+
+  datasource:
+    url: jdbc:postgresql://postgresql:5432/scolaire_gestion_dev
+    username: root
+    password: passer
+
+isep:
+  dbe:
+    nbrApprenant: 34
+  taux:
+    fille: 0.65
+    etranger: 0.1
+
+
+
+
